@@ -1,13 +1,13 @@
 # Kidney access follow-ups
 
-[Open follow-ups](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3Afollow-up) · [Decisions needed](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22needs%20decision%22) · [Review dates](https://github.com/mettavector/kidney-access-followups/milestones) · [All issues](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue)
+[**Open the board**](https://github.com/users/mettavector/projects/1/views/1) · [Open follow-ups](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3Afollow-up) · [Decisions needed](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22needs%20decision%22) · [Review dates](https://github.com/mettavector/kidney-access-followups/milestones) · [All issues](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue)
 
 ## Next review · [January 1, 2027](https://github.com/mettavector/kidney-access-followups/milestone/1)
 
 | [Tested locally](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3Atested) | [Submitted](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3Asubmitted) | [Needs a decision](https://github.com/mettavector/kidney-access-followups/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22needs%20decision%22) |
 | --- | --- | --- |
 | [#2 · Dialysis center map presets](https://github.com/mettavector/kidney-access-followups/issues/2) | [#1 · Travel directory links](https://github.com/mettavector/kidney-access-followups/issues/1) | No decisions pending. |
-| Check the independent review and any competing fix before submitting. | Recheck the English and Spanish links. Record each destination. | — |
+| Independent review passed. Confirm the submission route and check for competing work. | Recheck the English and Spanish links. Record each destination. | — |
 
 ## How to review
 
